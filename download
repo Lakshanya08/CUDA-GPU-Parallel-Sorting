@@ -1,0 +1,7 @@
+parallel_sort
+*.o
+*.out
+*.log
+artifacts/*.csv
+artifacts/*.txt
+!artifacts/.gitkeep
